@@ -1,4 +1,4 @@
-# Workload Throttling Advisor (Computer Crash Fix)
+# Workload Throttling Advisor
 
 ## What it is
 
@@ -25,11 +25,11 @@ Limits never exceed the workload size, and parallel tasks are also capped by CPU
 
 The recommendations help spread out a large job so the computer is less likely to be overloaded.
 
-The recommendations are starting points, not a guarantee that every computer can safely run a job at those settings. Never use a setting higher than the limit already provided by your app or hardware. Save important work before testing, and stop the job immediately if the computer becomes hot, unstable, or unresponsive.
+The recommendations are workload estimates based on the supplied job size, CPU capacity, and memory budget. Apply them within the limits configured by the application and hardware, and monitor the workload during initial use.
 
-## Known limitations
+## Operating model
 
-This tool only calculates workload limits; it does not monitor the computer, change another app's settings, or directly repair crashes. Its recommendations are estimates, not guarantees, and only help when an app or job supports the suggested limits.
+The advisor calculates queue size, concurrency, and task-batch recommendations from workload and system inputs. Applications and schedulers apply those values through their own execution settings.
 
 It cannot fix overheating, damaged hardware, a failing power supply, malware, or a damaged operating system. If the computer crashes when no large job is running, have it checked by a qualified technician.
 
@@ -55,9 +55,9 @@ It cannot fix overheating, damaged hardware, a failing power supply, malware, or
 	- process work in groups no larger than the suggested size.
 5. Start with the recommendations. If the computer stays stable, increase the values slowly. If it becomes unstable, lower them again.
 
-The job or app must support these limits. This helper provides the numbers; it does not change another app automatically.
+The target job or application applies the recommended values through its own scheduling controls.
 
-Do not use this helper as a replacement for professional hardware or operating-system troubleshooting. It is intended only for reducing the amount of simultaneous work in a workload you understand.
+Use the advisor as a workload-planning aid alongside normal hardware and operating-system diagnostics.
 
 ## How to test it as a user
 
