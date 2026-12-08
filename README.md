@@ -116,3 +116,5 @@ Provides queue, concurrency, and batch-size recommendations using workload size 
 **Connection contract:** A Python adapter supplies the workload and resource inputs and returns the recommended limits as structured planning data.
 
 The central integration guide and module inventory are maintained in the [AI Reliability & Operations Framework](https://github.com/Slangy0-AFK/AI-Reliability-Operations-Framework). Each repository retains its own source, version history, and release process.
+
+**Runtime handoff:** The host registers a Python adapter around the workload advisor. The adapter returns queue, concurrency, and batch recommendations as structured planning data.
