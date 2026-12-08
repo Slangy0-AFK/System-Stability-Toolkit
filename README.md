@@ -21,7 +21,7 @@ You enter an estimate of the job size. The helper recommends:
 - how many tasks to run at once; and
 - how large each group of work should be.
 
-Limits never exceed the workload size, and parallel tasks are also capped by CPU cores and available memory. Use `--cpu-cores`, `--memory-mb` and `--memory-per-task-mb` (default 256) to override the detected values.
+Recommended limits are capped by workload size, CPU cores, and available memory. Use `--cpu-cores`, `--memory-mb` and `--memory-per-task-mb` (default 256) to override the detected values.
 
 The recommendations help spread out a large job so the computer is less likely to be overloaded.
 
