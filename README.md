@@ -1,8 +1,6 @@
-# Workload Throttling Advisor
+# System Stability Toolkit
 
-## What it is
-
-This is a small helper for jobs that make a computer freeze, slow down, or close unexpectedly because too much work is being done at the same time.
+The System Stability Toolkit provides workload planning for applications that need to manage queue size, concurrency, and task batches against available CPU and memory capacity.
 
 ## Download
 
@@ -30,8 +28,6 @@ The recommendations are workload estimates based on the supplied job size, CPU c
 ## Operating model
 
 The advisor calculates queue size, concurrency, and task-batch recommendations from workload and system inputs. Applications and schedulers apply those values through their own execution settings.
-
-It cannot fix overheating, damaged hardware, a failing power supply, malware, or a damaged operating system. If the computer crashes when no large job is running, have it checked by a qualified technician.
 
 ## How to apply it
 
