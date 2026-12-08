@@ -106,3 +106,13 @@ To receive the recommendations in JSON format for another program, run:
 ```text
 python3 crash_fix.py 2048 --json
 ```
+
+## Integration with the AI Reliability & Operations Framework
+
+**System role:** Workload and resource planning.
+
+Provides queue, concurrency, and batch-size recommendations using workload size and available system capacity.
+
+**Connection contract:** A Python adapter supplies the workload and resource inputs and returns the recommended limits as structured planning data.
+
+The central integration guide and module inventory are maintained in the [AI Reliability & Operations Framework](https://github.com/Slangy0-AFK/AI-Reliability-Operations-Framework). Each repository retains its own source, version history, and release process.
