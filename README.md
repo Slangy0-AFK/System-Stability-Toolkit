@@ -1,5 +1,7 @@
 # System Stability Toolkit
 
+System Stability Toolkit fixes AI workload overload: it plans queue size, concurrency, and batch size against CPU and memory limits so large jobs run steadily instead of crashing the machine.
+
 The System Stability Toolkit provides workload planning for applications that need to manage queue size, concurrency, and task batches against available CPU and memory capacity.
 
 ## Download
